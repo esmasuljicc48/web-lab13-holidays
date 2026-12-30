@@ -1,8 +1,8 @@
 # Public Holidays
 
-![CI](https://github.com/farisomanovic/web-lab13-holidays/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/esmasuljicc48/web-lab13-holidays/actions/workflows/ci.yml/badge.svg)
 
-**Live:** PASTE-LIVE-LINK-HERE
+**Live:** https://web-lab13-holidays-production-24ea0509.up.railway.app
 
 Shows the public holidays of a chosen country and year. The page calls our own PHP endpoint
 (`/api/holidays.php`), which gets the data from the [Nager.Date](https://date.nager.at/) API.
@@ -23,4 +23,4 @@ vendor/bin/phpunit                   # the unit tests
 
 ## Red run (not deployed)
 
-PASTE-RED-RUN-LINK-HERE
+https://github.com/esmasuljicc48/web-lab13-holidays/actions/runs/52732692257
